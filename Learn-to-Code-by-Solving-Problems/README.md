@@ -4,6 +4,24 @@ Private teacher materials. Each problem has a runnable Jupyter notebook: Define 
 
 **Version 1 is always the complete textbook solution**, preserving variable names and logic. Textbook refinements are explicitly labeled. Our teaching extensions are explicitly distinguished from textbook alternatives. Use the test cells to compare all versions with identical inputs. No PDF or paper inserts required.
 
+## Visual Edition — Midnight Ocean
+
+All 35 notebooks use a consistent instructional palette and section hierarchy. The 25 main examples include an SVG algorithm flow, problem-specific manual trace, version roadmap, bilingual reasoning, and common pitfalls. Nine main examples additionally include a dedicated Visual Lab (cycle arithmetic, playlist rotations, encoded chunks, neighborhood number lines, student allocation, matrix aggregation, graph coloring, range counting, and interval union). The 10 chapter exercise notebooks include a chapter-specific practice diagram and checklist, without invented official answers.
+
+| Section | Color | Purpose |
+|---|---|---|
+| Define | Blue | Understand the contract and manually solve examples |
+| Plan | Cyan | Discover the algorithm and its state transitions |
+| Try | Indigo | Preserve the complete original textbook baseline |
+| Iterate | Amber | Diagnose, derive, compare and refine |
+| Verify | Green | Compare outputs across versions |
+| Reflect & Transfer | Purple | Extract reusable patterns |
+
+### How to use the visuals
+SVG diagrams are embedded as precomputed notebook outputs, with self-contained Python/IPython display cells that can regenerate them. Expand the hidden source if you want to edit a diagram. No separate image files or custom Jupyter theme installation are required. The adjacent Markdown trace tables and explanations provide a readable fallback if a notebook renderer does not display SVG output. The palette is a content theme; it does not override the user's JupyterLab or Colab interface theme.
+
+**Verification scope:** Original executable code cells were preserved during the visual redesign. All 35 notebook updates were committed. A representative SVG (Village Neighborhood) was rendered locally for visual inspection. Full Python execution, online-judge acceptance, and every client-specific rendering mode have not yet been verified.
+
 ## Chapter 1 — Getting Started
 - [Chapter Exercises — 5 original exercises](Chapter_01/Chapter_Exercises.ipynb) — exercise register and working template; official solutions optional
 - [01 Word Count](Chapter_01/01_Word_Count.ipynb)
