@@ -1,0 +1,25 @@
+name: Teacher handbook validation
+on:
+  push:
+    paths:
+      - 'Learn-to-Code-by-Solving-Problems/**'
+      - '.github/workflows/teacher-handbook-validation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install nbformat ipython cairosvg
+      - run: python Learn-to-Code-by-Solving-Problems/validate_notebooks.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: teacher-handbook-validation-report
+          path: Learn-to-Code-by-Solving-Problems/validation_results.json
