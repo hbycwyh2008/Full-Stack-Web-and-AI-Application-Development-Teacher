@@ -5,34 +5,64 @@ Private teacher materials. Each problem has a runnable Jupyter notebook: Define 
 **Version 1 is always the complete textbook solution**, preserving variable names and logic. Textbook refinements are explicitly labeled. Our teaching extensions are explicitly distinguished from textbook alternatives. Use the test cells to compare all versions with identical inputs. No PDF or paper inserts required.
 
 ## Chapter 1 — Getting Started
-- [Chapter Exercises — 5 original exercises](Chapter_01/Chapter_Exercises.ipynb) — exercise register and working template; official solutions pending verification
+- [Chapter Exercises — 5 original exercises](Chapter_01/Chapter_Exercises.ipynb) — exercise register and working template; official solutions optional
 - [01 Word Count](Chapter_01/01_Word_Count.ipynb)
 - [02 Cone Volume](Chapter_01/02_Cone_Volume.ipynb)
 
 ## Chapter 2 — Making Decisions
-- [Chapter Exercises — 5 original exercises](Chapter_02/Chapter_Exercises.ipynb) — exercise register and working template; official solutions pending verification
+- [Chapter Exercises — 5 original exercises](Chapter_02/Chapter_Exercises.ipynb) — exercise register and working template; official solutions optional
 - [03 Winning Team](Chapter_02/03_Winning_Team.ipynb)
 - [04 Telemarketers](Chapter_02/04_Telemarketers.ipynb)
 
 ## Chapter 3 — Definite Loops
-- [Chapter Exercises — 7 original exercises](Chapter_03/Chapter_Exercises.ipynb) — exercise register and working template; official solutions pending verification
+- [Chapter Exercises — 7 original exercises](Chapter_03/Chapter_Exercises.ipynb) — exercise register and working template; official solutions optional
 - [05 Three Cups](Chapter_03/05_Three_Cups.ipynb)
 - [06 Occupied Spaces](Chapter_03/06_Occupied_Spaces.ipynb)
 - [07 Data Plan](Chapter_03/07_Data_Plan.ipynb)
 
 ## Chapter 4 — Indefinite Loops
-- [Chapter Exercises — 6 original exercises](Chapter_04/Chapter_Exercises.ipynb) — exercise register and working template; official solutions pending verification
+- [Chapter Exercises — 6 original exercises](Chapter_04/Chapter_Exercises.ipynb) — exercise register and working template; official solutions optional
 - [08 Slot Machines](Chapter_04/08_Slot_Machines.ipynb)
 - [09 Song Playlist](Chapter_04/09_Song_Playlist.ipynb)
 - [10 Secret Sentence](Chapter_04/10_Secret_Sentence.ipynb)
 
 ## Chapter 5 — Lists
-- [Chapter Exercises — 12 original exercises](Chapter_05/Chapter_Exercises.ipynb) — exercise register and working template; official solutions pending verification
+- [Chapter Exercises — 12 original exercises](Chapter_05/Chapter_Exercises.ipynb) — exercise register and working template; official solutions optional
 - [11 Village Neighborhood](Chapter_05/11_Village_Neighborhood.ipynb)
 - [12 School Trip](Chapter_05/12_School_Trip.ipynb)
 - [13 Baker Bonus](Chapter_05/13_Baker_Bonus.ipynb)
 
+## Chapter 6 — Designing Programs with Functions
+- [14 Card Game](Chapter_06/14_Card_Game.ipynb)
+- [15 Action Figures](Chapter_06/15_Action_Figures.ipynb)
+- [Chapter Exercises — 6 numbered exercises](Chapter_06/Chapter_Exercises.ipynb) — exercise register; official solutions optional
+
+## Chapter 7 — Reading and Writing Files
+- [16 Essay Formatting](Chapter_07/16_Essay_Formatting.ipynb)
+- [17 Farm Seeding](Chapter_07/17_Farm_Seeding.ipynb)
+- [Chapter Exercises — 7 numbered exercises](Chapter_07/Chapter_Exercises.ipynb) — exercise register; official solutions optional
+
+## Chapter 8 — Organizing Values Using Sets and Dictionaries
+- [18 Email Addresses](Chapter_08/18_Email_Addresses.ipynb)
+- [19 Common Words](Chapter_08/19_Common_Words.ipynb)
+- [20 Cities and States](Chapter_08/20_Cities_and_States.ipynb)
+- [Chapter Exercises — 7 numbered exercises](Chapter_08/Chapter_Exercises.ipynb) — exercise register; official solutions optional
+
+## Chapter 9 — Designing Algorithms with Complete Search
+- [21 Lifeguards](Chapter_09/21_Lifeguards.ipynb)
+- [22 Ski Hills](Chapter_09/22_Ski_Hills.ipynb)
+- [23 Cow Baseball](Chapter_09/23_Cow_Baseball.ipynb)
+- [Chapter Exercises — 10 numbered exercises](Chapter_09/Chapter_Exercises.ipynb) — exercise register; official solutions optional
+
+## Chapter 10 — Big O and Program Efficiency
+- [24 Longest Scarf](Chapter_10/24_Longest_Scarf.ipynb)
+- [25 Ribbon Painting](Chapter_10/25_Ribbon_Painting.ipynb)
+- [Chapter Exercises — 8 numbered exercises](Chapter_10/Chapter_Exercises.ipynb) — exercise register; official solutions optional
+
 Source: Daniel Zingaro, *Learn to Code by Solving Problems* (No Starch Press). Examples and baseline listings referenced in each notebook. Teacher-only; do not distribute answer notebooks to students.
 
 ## Chapter exercise policy
-All chapter-end exercises are indexed in textbook order with direct judge links. They are required additions to the handbook. Preserve verified author-provided sample solutions as V1; when unavailable, distinguish independently developed solutions explicitly. Each exercise will use the same problem-solving workflow as the main examples. The official author solution archive was inaccessible during this update; exercise notebooks are working templates, not completed solutions.
+All 73 numbered chapter-end exercises from Chapters 1–10 are indexed in textbook order (including Chapter 6's revisit/refactor assignment). Author-provided answers are optional: do not invent or mislabel a V1 for exercises without a verified official answer. The exercise notebooks are registers and optional working templates, not completed answer keys.
+
+## Coverage and verification
+25 main examples, 73 numbered exercise entries, all 10 chapters. Main-example V1 preserves the first complete printed textbook listing, even when the baseline is intentionally too slow. Textbook alternatives and our extensions are labeled. For USACO file-based problems, test harnesses use temporary directories. Notebook structure and repository paths were checked; local Python execution and judge acceptance have not yet been verified.
