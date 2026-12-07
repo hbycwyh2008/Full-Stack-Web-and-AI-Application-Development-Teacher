@@ -18,8 +18,12 @@ jobs:
           python-version: '3.11'
       - run: pip install nbformat ipython cairosvg
       - run: python Learn-to-Code-by-Solving-Problems/validate_notebooks.py
+      - name: Advanced differential, exhaustive and performance tests
+        run: python Learn-to-Code-by-Solving-Problems/advanced_validation.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: teacher-handbook-validation-report
-          path: Learn-to-Code-by-Solving-Problems/validation_results.json
+          path: |
+            Learn-to-Code-by-Solving-Problems/validation_results.json
+            Learn-to-Code-by-Solving-Problems/advanced_validation_results.json
