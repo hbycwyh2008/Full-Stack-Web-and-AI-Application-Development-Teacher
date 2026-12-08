@@ -19,8 +19,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install nbformat ipython cairosvg
+      - run: pip install nbformat ipython cairosvg ipywidgets
       - run: python Learn-to-Code-by-Solving-Problems/validate_notebooks.py
+      - name: Exercise live Jupyter widget callbacks
+        run: python Learn-to-Code-by-Solving-Problems/test_interactive_studio.py
       - name: Advanced differential, exhaustive and performance tests
         run: python Learn-to-Code-by-Solving-Problems/advanced_validation.py
       - uses: actions/upload-artifact@v4
