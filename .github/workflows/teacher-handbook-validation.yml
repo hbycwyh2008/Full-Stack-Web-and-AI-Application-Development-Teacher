@@ -5,6 +5,9 @@ on:
       - 'Learn-to-Code-by-Solving-Problems/**'
       - '.github/workflows/teacher-handbook-validation.yml'
   workflow_dispatch:
+concurrency:
+  group: teacher-handbook-validation-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
