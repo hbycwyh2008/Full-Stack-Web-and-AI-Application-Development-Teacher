@@ -27,6 +27,15 @@ def inspect_notebook(path):
     namespace = {"__name__": "__main__"}
     output = io.StringIO()
     for i, cell in enumerate(nb.cells, 1):
+        if cell.cell_type == "markdown":
+            for rel in re.findall(r'!\[[^\]]*\]\((visuals/[^)]+\.svg)\)', as_text(cell.source)):
+                svg_path = path.parent / rel
+                svg = svg_path.read_text(encoding="utf-8")
+                ET.fromstring(svg)
+                png = cairosvg.svg2png(bytestring=svg.encode("utf-8"))
+                assert png.startswith(b"\x89PNG\r\n\x1a\n")
+                diagrams += 1
+            continue
         if cell.cell_type != "code":
             continue
         source = as_text(cell.source)
