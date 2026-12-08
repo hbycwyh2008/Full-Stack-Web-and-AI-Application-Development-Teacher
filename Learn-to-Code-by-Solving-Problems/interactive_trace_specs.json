@@ -1,0 +1,716 @@
+{
+  "schema": 1,
+  "source_note": "Curated constructed or source-described teaching traces; steps are independent of user-selected test case.",
+  "main_traces": {
+    "01_Word_Count": [
+      {
+        "title": "Input line",
+        "state": "this | is | my | first | python | program",
+        "explain": "Count words rather than characters. The given example contains six whitespace-delimited words.",
+        "focus": 0
+      },
+      {
+        "title": "Tokenize",
+        "state": "this | is | my | first | python | program",
+        "explain": "Each token is one word; the original problem guarantees an input format suitable for its counting rule.",
+        "focus": 2
+      },
+      {
+        "title": "Accumulate",
+        "state": "1 | 2 | 3 | 4 | 5 | 6",
+        "explain": "There are six words, and therefore five separating spaces in the textbook case.",
+        "focus": 5
+      },
+      {
+        "title": "Output",
+        "state": "6",
+        "explain": "Return/print the word count.",
+        "focus": 0
+      }
+    ],
+    "02_Cone_Volume": [
+      {
+        "title": "Define inputs",
+        "state": "r = 4 | h = 6",
+        "explain": "The worked example uses radius 4 and height 6.",
+        "focus": 0
+      },
+      {
+        "title": "Square the radius",
+        "state": "r^2 = 16 | h = 6",
+        "explain": "Area of the circular base is pi times 16.",
+        "focus": 0
+      },
+      {
+        "title": "Multiply and divide",
+        "state": "16 * 6 / 3 = 32",
+        "explain": "Cone volume is one third of base area times height.",
+        "focus": 0
+      },
+      {
+        "title": "Final volume",
+        "state": "32 * pi | about 100.531",
+        "explain": "The exact expression is 32*pi. The decimal is an approximation.",
+        "focus": 1
+      }
+    ],
+    "03_Winning_Team": [
+      {
+        "title": "Read team counts",
+        "state": "A: 1,2,3 | B: 2,1,0",
+        "explain": "For each team, counts correspond to 3-point, 2-point, and 1-point scores.",
+        "focus": 0
+      },
+      {
+        "title": "Calculate A",
+        "state": "1*3 + 2*2 + 3*1 | 10",
+        "explain": "Accumulate weighted scores for team A.",
+        "focus": 1
+      },
+      {
+        "title": "Calculate B",
+        "state": "2*3 + 1*2 + 0*1 | 8",
+        "explain": "Apply the same formula to team B.",
+        "focus": 1
+      },
+      {
+        "title": "Compare",
+        "state": "A = 10 | B = 8 | winner A",
+        "explain": "Use if/elif/else to include the tie case.",
+        "focus": 2
+      }
+    ],
+    "04_Telemarketers": [
+      {
+        "title": "Read digits",
+        "state": "8 | 1 | 1 | 9",
+        "explain": "Input is four digits in order.",
+        "focus": 0
+      },
+      {
+        "title": "Check outer digits",
+        "state": "first = 8 | last = 9",
+        "explain": "Both first and last must be 8 or 9.",
+        "focus": 1
+      },
+      {
+        "title": "Check middle",
+        "state": "1 | 1",
+        "explain": "The two middle digits must match.",
+        "focus": 1
+      },
+      {
+        "title": "Combine conditions",
+        "state": "True | True | True",
+        "explain": "All three predicates hold, so the result is 'ignore'.",
+        "focus": 2
+      }
+    ],
+    "05_Three_Cups": [
+      {
+        "title": "Start",
+        "state": "1 | 2 | 3",
+        "explain": "The ball starts under cup 1.",
+        "focus": 0
+      },
+      {
+        "title": "Swap A",
+        "state": "1 | 2* | 3",
+        "explain": "A exchanges cups 1 and 2. The ball moves to cup 2.",
+        "focus": 1
+      },
+      {
+        "title": "Swap C",
+        "state": "1 | 2* | 3",
+        "explain": "C exchanges cups 1 and 3. Ball stays in cup 2.",
+        "focus": 1
+      },
+      {
+        "title": "Swap B",
+        "state": "1 | 2 | 3*",
+        "explain": "B exchanges cups 2 and 3. Ball moves to cup 3.",
+        "focus": 2
+      },
+      {
+        "title": "Swap A",
+        "state": "1 | 2 | 3*",
+        "explain": "A does not affect cup 3. Final answer is 3.",
+        "focus": 2
+      }
+    ],
+    "06_Occupied_Spaces": [
+      {
+        "title": "Read both rows",
+        "state": "CC. | .C.",
+        "explain": "Two rows describe yesterday and today, position by position.",
+        "focus": 0
+      },
+      {
+        "title": "Position 0",
+        "state": "C | . | count 0",
+        "explain": "A car was present yesterday but not today. Do not count.",
+        "focus": 0
+      },
+      {
+        "title": "Position 1",
+        "state": "C | C | count 1",
+        "explain": "Both days have a car at the same position. Add one.",
+        "focus": 2
+      },
+      {
+        "title": "Position 2",
+        "state": ". | . | count 1",
+        "explain": "Both days are empty here. Final shared-occupied count is 1.",
+        "focus": 2
+      }
+    ],
+    "07_Data_Plan": [
+      {
+        "title": "Initial allowance",
+        "state": "10 MB | carry 0",
+        "explain": "Start with monthly allowance 10 MB and no unused data.",
+        "focus": 0
+      },
+      {
+        "title": "Month 1: use 4",
+        "state": "available 10 | carry 6",
+        "explain": "After month 1, six megabytes carry forward.",
+        "focus": 1
+      },
+      {
+        "title": "Month 2: use 12",
+        "state": "available 16 | carry 4",
+        "explain": "New allowance plus carryover: 10+6-12=4.",
+        "focus": 1
+      },
+      {
+        "title": "Month 3: use 1",
+        "state": "available 14 | carry 13",
+        "explain": "The unused allowance after month 3 is thirteen.",
+        "focus": 1
+      },
+      {
+        "title": "Next month",
+        "state": "carry 13 | add 10 | output 23",
+        "explain": "Answer is next month's available data, not simply the carry.",
+        "focus": 2
+      }
+    ],
+    "08_Slot_Machines": [
+      {
+        "title": "Initialize",
+        "state": "quarters 1 | M1 count 0 | M2 count 0 | M3 count 0",
+        "explain": "Constructed boundary example: one quarter, no machine near a payout.",
+        "focus": 0
+      },
+      {
+        "title": "Choose machine",
+        "state": "turn 1 | machine 1",
+        "explain": "Play order cycles through the three machines.",
+        "focus": 1
+      },
+      {
+        "title": "Spend a quarter",
+        "state": "quarters 0 | plays 1",
+        "explain": "Cost is deducted before checking the payout condition.",
+        "focus": 0
+      },
+      {
+        "title": "Check payout",
+        "state": "M1 count 1 | no prize",
+        "explain": "M1 has not reached its payout interval.",
+        "focus": 1
+      },
+      {
+        "title": "Stop",
+        "state": "quarters 0 | total plays 1",
+        "explain": "Cannot play again without another quarter. The constructed example ends.",
+        "focus": 1
+      }
+    ],
+    "09_Song_Playlist": [
+      {
+        "title": "Initial playlist",
+        "state": "A | B | C | D | E",
+        "explain": "Songs begin in alphabetical order.",
+        "focus": 0
+      },
+      {
+        "title": "Button 1 twice",
+        "state": "C | D | E | A | B",
+        "explain": "Left rotate twice: ABCDE -> BCDEA -> CDEAB.",
+        "focus": 0
+      },
+      {
+        "title": "Button 3 once",
+        "state": "D | C | E | A | B",
+        "explain": "Swap the first two songs.",
+        "focus": 0
+      },
+      {
+        "title": "Button 4: stop",
+        "state": "D | C | E | A | B",
+        "explain": "Termination does not modify the playlist. Output D C E A B.",
+        "focus": 0
+      }
+    ],
+    "10_Secret_Sentence": [
+      {
+        "title": "Encoded input",
+        "state": "ipi | lipikepe | yopoupu",
+        "explain": "Each encoded vowel is followed by p and the same vowel again.",
+        "focus": 0
+      },
+      {
+        "title": "Decode ipi",
+        "state": "i | remaining lipikepe yopoupu",
+        "explain": "Keep i and skip the two inserted characters p and i.",
+        "focus": 0
+      },
+      {
+        "title": "Decode lipikepe",
+        "state": "like | remaining yopoupu",
+        "explain": "Copy consonants normally; take one character from each encoded vowel triplet.",
+        "focus": 0
+      },
+      {
+        "title": "Decode yopoupu",
+        "state": "you",
+        "explain": "Repeat until the full encoded text is consumed.",
+        "focus": 0
+      },
+      {
+        "title": "Decoded output",
+        "state": "i | like | you",
+        "explain": "The result is 'i like you'.",
+        "focus": 1
+      }
+    ],
+    "11_Village_Neighborhood": [
+      {
+        "title": "Read unsorted positions",
+        "state": "20 | 50 | 4 | 19 | 15 | 1",
+        "explain": "Positions in the first sample are not sorted.",
+        "focus": 2
+      },
+      {
+        "title": "Sort",
+        "state": "1 | 4 | 15 | 19 | 20 | 50",
+        "explain": "Only the four interior villages have finite neighborhoods.",
+        "focus": 2
+      },
+      {
+        "title": "Compute interior sizes",
+        "state": "7.0 | 7.5 | 2.5 | 15.5",
+        "explain": "For sorted interior village i: (a[i+1]-a[i-1])/2.",
+        "focus": 2
+      },
+      {
+        "title": "Find minimum",
+        "state": "2.5",
+        "explain": "The minimum finite neighborhood is 2.5.",
+        "focus": 0
+      }
+    ],
+    "12_School_Trip": [
+      {
+        "title": "Input",
+        "state": "cost 50 | n 9 | 0.7,0.1,0.1,0.1",
+        "explain": "The worked example defines student proportions and trip cost.",
+        "focus": 2
+      },
+      {
+        "title": "Estimate groups",
+        "state": "6.3 | 0.9 | 0.9 | 0.9",
+        "explain": "Multiply each proportion by 9 students.",
+        "focus": 0
+      },
+      {
+        "title": "Truncate then assign remainder",
+        "state": "6,0,0,0 | missing 3 | 9,0,0,0",
+        "explain": "Assign leftover students to the unique largest group.",
+        "focus": 2
+      },
+      {
+        "title": "Compare revenue",
+        "state": "revenue 108 | half 54 | cost 50",
+        "explain": "The available share is sufficient; the output is NO.",
+        "focus": 2
+      }
+    ],
+    "13_Baker_Bonus": [
+      {
+        "title": "Input matrix",
+        "state": "4 days | 6 stores",
+        "explain": "For the textbook matrix, sum rows and columns separately.",
+        "focus": 0
+      },
+      {
+        "title": "Row bonuses",
+        "state": "day 0: 26 -> 2 | day 3: 52 -> 4",
+        "explain": "Rows divisible by 13 contribute bonus by their quotient.",
+        "focus": 1
+      },
+      {
+        "title": "Column bonuses",
+        "state": "store 1: 39 -> 3",
+        "explain": "Count eligible column totals too.",
+        "focus": 0
+      },
+      {
+        "title": "Add",
+        "state": "2 | 4 | 3 | total 9",
+        "explain": "The output is 9; each qualifying row/column adds its own bonus.",
+        "focus": 3
+      }
+    ],
+    "14_Card_Game": [
+      {
+        "title": "Draw queen",
+        "state": "A | queen | check next 2",
+        "explain": "A high card earns 2 only when the next two cards are not high.",
+        "focus": 1
+      },
+      {
+        "title": "Check following cards",
+        "state": "three | seven | safe",
+        "explain": "Both are ordinary ranks, so A scores 2.",
+        "focus": 2
+      },
+      {
+        "title": "Draw king later",
+        "state": "B | king | check next 3",
+        "explain": "A later jack appears in the inspection window and invalidates the award.",
+        "focus": 1
+      },
+      {
+        "title": "Draw jack",
+        "state": "B | jack | next eight",
+        "explain": "A later jack followed by eight yields 1 point for B.",
+        "focus": 1
+      },
+      {
+        "title": "Verify rule structure",
+        "state": "lookahead | remaining | player parity",
+        "explain": "The official game uses all 52 cards; this trace is the book's 10-card teaching extract.",
+        "focus": 0
+      }
+    ],
+    "15_Action_Figures": [
+      {
+        "title": "Original boxes",
+        "state": "[4,5,7] | [1,2]",
+        "explain": "Contents of a box cannot be rearranged or reversed.",
+        "focus": 0
+      },
+      {
+        "title": "Check internal order",
+        "state": "4<=5<=7 | 1<=2",
+        "explain": "Both boxes are already nondecreasing internally.",
+        "focus": 0
+      },
+      {
+        "title": "Order boxes",
+        "state": "[1,2] | [4,5,7]",
+        "explain": "Sort by each box's first value; check the neighboring boundary.",
+        "focus": 1
+      },
+      {
+        "title": "Concatenate",
+        "state": "1 | 2 | 4 | 5 | 7",
+        "explain": "Combined sequence is nondecreasing; answer YES.",
+        "focus": 2
+      }
+    ],
+    "16_Essay_Formatting": [
+      {
+        "title": "Input",
+        "state": "k=13 | perhaps | better | poetry",
+        "explain": "The word processor counts letters but not spaces toward k.",
+        "focus": 0
+      },
+      {
+        "title": "Add first word",
+        "state": "perhaps = 7 | used 7",
+        "explain": "Current line has seven letters.",
+        "focus": 1
+      },
+      {
+        "title": "Try second word",
+        "state": "better = 6 | used 13",
+        "explain": "7+6=13, so both words can share the first line.",
+        "focus": 1
+      },
+      {
+        "title": "Next would overflow",
+        "state": "poetry = 6 | 13+6 > 13",
+        "explain": "Flush the first line before beginning a new one.",
+        "focus": 1
+      },
+      {
+        "title": "First formatted line",
+        "state": "perhaps | better",
+        "explain": "The line contains one actual space between words.",
+        "focus": 1
+      }
+    ],
+    "17_Farm_Seeding": [
+      {
+        "title": "Input",
+        "state": "8 pastures | 6 constraints",
+        "explain": "Linked pasture pairs must use different seed types.",
+        "focus": 0
+      },
+      {
+        "title": "Greedy lexicographic choice",
+        "state": "1 | 2 | 1 | 3",
+        "explain": "Choose the lowest allowable seed for each pasture in index order.",
+        "focus": 3
+      },
+      {
+        "title": "Continue",
+        "state": "4 | 1 | 1 | 1",
+        "explain": "Avoid matches along previously processed edges.",
+        "focus": 0
+      },
+      {
+        "title": "Output",
+        "state": "1 | 2 | 1 | 3 | 4 | 1 | 1 | 1",
+        "explain": "The constructed trace matches the textbook example output 12134111.",
+        "focus": 3
+      }
+    ],
+    "18_Email_Addresses": [
+      {
+        "title": "Raw candidates",
+        "state": "a.b+tag@EXAMPLE.COM | ab@example.com",
+        "explain": "Under this contest's rules these may refer to one canonical identity.",
+        "focus": 0
+      },
+      {
+        "title": "Lowercase",
+        "state": "a.b+tag@example.com | ab@example.com",
+        "explain": "Case is ignored in both local and domain parts.",
+        "focus": 0
+      },
+      {
+        "title": "Normalize local part",
+        "state": "ab@example.com | ab@example.com",
+        "explain": "Remove dots and discard local characters from the first '+' onward.",
+        "focus": 1
+      },
+      {
+        "title": "Deduplicate",
+        "state": "unique identity count 1",
+        "explain": "Insert normalized addresses into a set to count unique ones.",
+        "focus": 0
+      }
+    ],
+    "19_Common_Words": [
+      {
+        "title": "Read words",
+        "state": "cut | gully | storm | brook",
+        "explain": "Count frequencies, not alphabetical positions.",
+        "focus": 0
+      },
+      {
+        "title": "Frequency table",
+        "state": "cut:4 | gully:3 | storm:2 | brook:2",
+        "explain": "A sample frequency table groups equal counts.",
+        "focus": 2
+      },
+      {
+        "title": "Determine ranks",
+        "state": "rank 1: 4 | rank 2: 3 | rank 3: 2",
+        "explain": "Rank counts distinct frequency levels.",
+        "focus": 2
+      },
+      {
+        "title": "Select rank 3",
+        "state": "storm | brook",
+        "explain": "Both words with frequency 2 are third most common.",
+        "focus": 1
+      }
+    ],
+    "20_Cities_and_States": [
+      {
+        "title": "Read pair 1",
+        "state": "SCRANTON | PA",
+        "explain": "Use the first two letters of the city and the state abbreviation.",
+        "focus": 0
+      },
+      {
+        "title": "Read pair 2",
+        "state": "PARKER | SC",
+        "explain": "City prefix PA is the other's state; city prefix SC is the first state.",
+        "focus": 0
+      },
+      {
+        "title": "Check reciprocity",
+        "state": "SC == SC | PA == PA",
+        "explain": "Require both directional prefix/state matches, with different states.",
+        "focus": 1
+      },
+      {
+        "title": "Count unordered pairs",
+        "state": "1",
+        "explain": "The two entries form exactly one valid unordered pair.",
+        "focus": 0
+      }
+    ],
+    "21_Lifeguards": [
+      {
+        "title": "Read intervals",
+        "state": "[5,8) | [10,15) | [17,25) | [9,20)",
+        "explain": "Intervals are half-open: [start,end).",
+        "focus": 0
+      },
+      {
+        "title": "Evaluate firing",
+        "state": "fire [10,15)",
+        "explain": "The target is maximum union coverage after removing exactly one guard.",
+        "focus": 0
+      },
+      {
+        "title": "Union remaining",
+        "state": "[5,8) | [9,25)",
+        "explain": "The two later intervals merge through overlap.",
+        "focus": 1
+      },
+      {
+        "title": "Count coverage",
+        "state": "3 | 16 | total 19",
+        "explain": "Lengths are 8-5=3 and 25-9=16, totaling 19.",
+        "focus": 2
+      }
+    ],
+    "22_Ski_Hills": [
+      {
+        "title": "Read heights",
+        "state": "23 | 40 | 16 | 2",
+        "explain": "Every hill may be moved inside a window of width 17.",
+        "focus": 0
+      },
+      {
+        "title": "Try candidate window",
+        "state": "12 | ... | 29",
+        "explain": "Check all possible low endpoints to find minimum squared adjustment cost.",
+        "focus": 0
+      },
+      {
+        "title": "Compute adjustment",
+        "state": "40->29: 121 | 2->12: 100",
+        "explain": "Other hills already lie inside the candidate window.",
+        "focus": 0
+      },
+      {
+        "title": "Sum cost",
+        "state": "121 | 100 | 221",
+        "explain": "This optimal window costs 221; another optimal window may tie.",
+        "focus": 2
+      }
+    ],
+    "23_Cow_Baseball": [
+      {
+        "title": "Sort positions",
+        "state": "1 | 6 | 11 | 14 | 16 | 18 | 23",
+        "explain": "A triple x<y<z must satisfy y-x <= z-y <= 2*(y-x).",
+        "focus": 0
+      },
+      {
+        "title": "Choose first two",
+        "state": "x=1 | y=6 | gap=5",
+        "explain": "Then z-y must lie between 5 and 10 inclusive.",
+        "focus": 1
+      },
+      {
+        "title": "Bound third position",
+        "state": "z from 11 to 16",
+        "explain": "Convert gap constraints to an index-search interval.",
+        "focus": 1
+      },
+      {
+        "title": "Count candidate z",
+        "state": "11 | 14 | 16",
+        "explain": "These three candidates work for x=1,y=6.",
+        "focus": 2
+      },
+      {
+        "title": "Extend all pairs",
+        "state": "total 11 triples",
+        "explain": "The textbook example contains 11 valid triples overall.",
+        "focus": 0
+      }
+    ],
+    "24_Longest_Scarf": [
+      {
+        "title": "Read color positions",
+        "state": "18 | 4 | 4 | 2 | 1 | 2",
+        "explain": "We want the longest contiguous sequence whose endpoint colors are an allowed pair.",
+        "focus": 0
+      },
+      {
+        "title": "Allowed endpoint colors",
+        "state": "(1,2) | (4,2) | (18,4)",
+        "explain": "The colors need not all match the endpoint colors inside the interval.",
+        "focus": 1
+      },
+      {
+        "title": "Check one pair",
+        "state": "4 at index 2 | 2 at index 6",
+        "explain": "This interval has length 6-2+1=5 in 1-based indexing.",
+        "focus": 1
+      },
+      {
+        "title": "Compare lengths",
+        "state": "2 | 5 | 3",
+        "explain": "The longest valid interval has length 5.",
+        "focus": 1
+      }
+    ],
+    "25_Ribbon_Painting": [
+      {
+        "title": "Initial ribbon",
+        "state": "20 positions | all purple",
+        "explain": "The ribbon starts with no blue coverage.",
+        "focus": 0
+      },
+      {
+        "title": "Apply wide interval",
+        "state": "[4,16) | 12 blue units",
+        "explain": "Painting intervals are half-open; overlapping strokes do not double-count.",
+        "focus": 0
+      },
+      {
+        "title": "Apply other strokes",
+        "state": "[18,19) | [4,14) | [5,12)",
+        "explain": "The last two strokes are already contained within [4,16).",
+        "focus": 0
+      },
+      {
+        "title": "Merge painted coverage",
+        "state": "[4,16) | [18,19)",
+        "explain": "The union of disjoint painted segments determines total blue length.",
+        "focus": 1
+      },
+      {
+        "title": "Count final colors",
+        "state": "blue 13 | purple 7",
+        "explain": "20-13=7 purple units remain; output 7 13.",
+        "focus": 0
+      }
+    ]
+  },
+  "practice_topics": {
+    "10": "Big O, preprocessing and performance trade-offs | 复杂度与优化权衡",
+    "01": "I/O, variables and arithmetic | 输入输出与表达式",
+    "02": "Conditionals and Boolean logic | 条件判断与布尔逻辑",
+    "03": "Definite loops, counters and simulation | for 循环与状态累计",
+    "04": "While loops, stopping rules and string processing | while 循环与结束条件",
+    "05": "Lists, sorting and 2D structures | 列表与排序、矩阵",
+    "06": "Functions, interfaces and decomposition | 函数抽象与自顶向下设计",
+    "07": "Text-file I/O and greedy processing | 文件读写与贪心处理",
+    "08": "Sets, dictionaries and canonicalization | 集合字典与规范化",
+    "09": "Complete search, candidates and pruning | 完全搜索、候选与剪枝"
+  }
+}
