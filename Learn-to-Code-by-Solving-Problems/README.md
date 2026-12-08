@@ -4,6 +4,22 @@ Private teacher materials. Each problem has a runnable Jupyter notebook: Define 
 
 **Version 1 is always the complete textbook solution**, preserving variable names and logic. Textbook refinements are explicitly labeled. Our teaching extensions are explicitly distinguished from textbook alternatives. Use the test cells to compare all versions with identical inputs. No PDF or paper inserts required.
 
+## Interactive Algorithm Studio — 全部 35 份 Notebook 已加入交互
+
+**25 main-problem notebooks:** Each includes a problem-specific visual state board and a **Previous / Next / Play / Reset** timeline (curated 3–5-step teaching trace), plus selectors for the **actual executable V1/V2/... solution**, existing regression cases and optional custom input. **Run selected version** executes the selected program and shows the output; **Compare all versions** shows outputs side by side, with expected results when available. The prewritten teaching trace illustrates the listed example and **does not recompute** from changed test input; the code-runner panel does execute the changed input.
+
+**10 chapter exercise notebooks:** Each includes an exercise picker covering the **73 indexed textbook chapter exercises**. Students can open the original judge link where supplied, enter Define/Plan notes and use a visual four-checkpoint progress bar (Define, pseudocode, testing, iteration). This is **an interactive planning aid**, not a claim that all 73 exercises have complete interactive algorithm simulators or official solution keys.
+
+### How to run / 如何运行
+
+1. Open any `.ipynb` from this repository in **JupyterLab**, **VS Code Jupyter**, or upload it to **Google Colab**. GitHub's notebook preview is **static** and cannot execute ipywidgets. For GitHub preview, each main example includes a readable step-by-step Markdown trace table.
+2. Use Python 3 with `ipywidgets` installed (run `%pip install ipywidgets` once if necessary). In Colab, if controls fail to display, run `from google.colab import output; output.enable_custom_widget_manager()` and rerun the interactive cell.
+3. Run the notebook cells **from top to bottom**, or run the original solution/helper/test cells and then the final `Interactive Algorithm Lab` / `Interactive Exercise Planner` cell.
+4. Press **Previous / Next / Play / Reset trace** to inspect the illustration. Then change **Case** and **Version** and click **Run selected version** or **Compare all versions** to execute real solution code.
+5. For your own input, select **Custom input**, enter text following the problem's original input contract, and click Run. Arbitrary inputs may not be valid for file-based/52-card problems; custom runs therefore have **no claimed expected answer**. Restart the kernel to reset the interactive state.
+
+**Implementation:** Each Notebook embeds the interaction code for standalone execution. The canonical reference is [interactive_studio_runtime.py](interactive_studio_runtime.py), the 25 curated traces are in [interactive_trace_specs.json](interactive_trace_specs.json), and GitHub Actions runs both the original notebook validator and [interactive widget smoke tests](test_interactive_studio.py). Original textbook V1, existing refinement versions and existing regression cases remain untouched.
+
 ## Visual Edition — Midnight Ocean
 
 All 35 notebooks use a consistent instructional palette and section hierarchy. The 25 main examples include an SVG algorithm flow, problem-specific manual trace, version roadmap, bilingual reasoning, and common pitfalls. Nine main examples additionally include a dedicated Visual Lab (cycle arithmetic, playlist rotations, encoded chunks, neighborhood number lines, student allocation, matrix aggregation, graph coloring, range counting, and interval union). The 10 chapter exercise notebooks include a chapter-specific practice diagram and checklist, without invented official answers.
