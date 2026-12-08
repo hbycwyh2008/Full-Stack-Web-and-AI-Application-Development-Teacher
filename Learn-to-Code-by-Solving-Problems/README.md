@@ -51,9 +51,12 @@ SVG diagrams are embedded as precomputed notebook outputs, with self-contained P
 - [13 Baker Bonus](Chapter_05/13_Baker_Bonus.ipynb)
 
 ## Chapter 6 — Designing Programs with Functions
-- [14 Card Game](Chapter_06/14_Card_Game.ipynb)
+- [14 Card Game — V1–V6, full code, per-version tests, and 3 flowcharts](Chapter_06/14_Card_Game.ipynb)
+- [Card Game Optimization Map — 14 directions, OOP / preprocessing / streaming illustrated](Chapter_06/Card_Game_Optimization_Guide.md)
 - [15 Action Figures](Chapter_06/15_Action_Figures.ipynb)
 - [Chapter Exercises — 6 numbered exercises](Chapter_06/Chapter_Exercises.ipynb) — exercise register; official solutions optional
+
+**Standalone Chapter 6 flowcharts:** [OOP](Chapter_06/visuals/14_Card_Game_V4_OOP.svg) · [Preprocessing](Chapter_06/visuals/14_Card_Game_V5_Preprocessing.svg) · [Streaming](Chapter_06/visuals/14_Card_Game_V6_Streaming.svg). Images are ASCII-safe SVG files and also embedded in the Notebook to avoid relying on one display method.
 
 ## Chapter 7 — Reading and Writing Files
 - [16 Essay Formatting](Chapter_07/16_Essay_Formatting.ipynb)
